@@ -102,7 +102,7 @@ python paper_trade.py      # 모의투자 1회 실행
 
 - 퀀트 트레이딩 동아리 Forif 회원
 - 관심 분야: 퀀트 운용, 자산배분, 리스크 관리
-- 이메일: your.email@example.com
+- 이메일: dntjd0101@hanyang.ac.kr
 - LinkedIn / 노션 포트폴리오: (링크 추가)
 
 ## 한계
